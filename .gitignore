@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+.ruff_cache/
+dist/
+build/
+
+# Node
+node_modules/
+.next/
+out/
+
+# SQLite
+*.db
+*.db-wal
+*.db-shm
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files
+data/
+# Large health export XMLs (but keep test fixtures)
+export*.xml
+!backend/tests/fixtures/*.xml
+
+# IDE / tool config
+.vscode/
+.idea/
+.claude/
+CLAUDE.md
+AGENTS.md
+
+# Environment
+.env
+.env.local

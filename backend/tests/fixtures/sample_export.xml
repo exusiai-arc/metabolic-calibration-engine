@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HealthData locale="en_US">
+  <ExportDate value="2025-01-16 08:00:00 +0800"/>
+  <Me HKCharacteristicTypeIdentifierDateOfBirth="1994-05-15"
+      HKCharacteristicTypeIdentifierBiologicalSex="HKBiologicalSexMale"
+      HKCharacteristicTypeIdentifierBloodType="HKBloodTypeNotSet"
+      HKCharacteristicTypeIdentifierFitzpatrickSkinType="HKFitzpatrickSkinTypeNotSet"/>
+
+  <!-- Jan 1: Full data day -->
+  <Record type="HKQuantityTypeIdentifierBodyMass" sourceName="InBody" startDate="2025-01-01 07:30:00 +0800" value="72.5" unit="kg"/>
+  <Record type="HKQuantityTypeIdentifierBodyFatPercentage" sourceName="InBody" startDate="2025-01-01 07:30:00 +0800" value="0.18" unit="%"/>
+  <Record type="HKQuantityTypeIdentifierLeanBodyMass" sourceName="InBody" startDate="2025-01-01 07:30:00 +0800" value="59.5" unit="kg"/>
+  <Record type="HKQuantityTypeIdentifierBasalEnergyBurned" sourceName="Apple Watch" startDate="2025-01-01 00:00:00 +0800" value="1420" unit="kcal"/>
+  <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" startDate="2025-01-01 06:00:00 +0800" value="180" unit="kcal"/>
+  <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" startDate="2025-01-01 14:00:00 +0800" value="120" unit="kcal"/>
+  <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" startDate="2025-01-01 08:00:00 +0800" value="3000" unit="count"/>
+  <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" startDate="2025-01-01 15:00:00 +0800" value="5000" unit="count"/>
+  <Record type="HKQuantityTypeIdentifierHeartRate" sourceName="Apple Watch" startDate="2025-01-01 09:00:00 +0800" value="68" unit="count/min"/>
+  <Record type="HKQuantityTypeIdentifierHeartRate" sourceName="Apple Watch" startDate="2025-01-01 14:00:00 +0800" value="72" unit="count/min"/>
+  <Record type="HKQuantityTypeIdentifierHeartRate" sourceName="Apple Watch" startDate="2025-01-01 20:00:00 +0800" value="70" unit="count/min"/>
+  <Record type="HKQuantityTypeIdentifierAppleExerciseTime" sourceName="Apple Watch" startDate="2025-01-01 07:00:00 +0800" value="25" unit="min"/>
+  <Record type="HKQuantityTypeIdentifierAppleStandHour" sourceName="Apple Watch" startDate="2025-01-01 09:00:00 +0800" value="1" unit="count"/>
+  <Record type="HKQuantityTypeIdentifierAppleStandHour" sourceName="Apple Watch" startDate="2025-01-01 10:00:00 +0800" value="1" unit="count"/>
+  <Record type="HKQuantityTypeIdentifierDistanceWalkingRunning" sourceName="Apple Watch" startDate="2025-01-01 08:00:00 +0800" value="6.2" unit="km"/>
+
+  <!-- Jan 2: Normal day -->
+  <Record type="HKQuantityTypeIdentifierBodyMass" sourceName="InBody" startDate="2025-01-02 07:30:00 +0800" value="72.3" unit="kg"/>
+  <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" startDate="2025-01-02 06:00:00 +0800" value="350" unit="kcal"/>
+  <Record type="HKQuantityTypeIdentifierBasalEnergyBurned" sourceName="Apple Watch" startDate="2025-01-02 00:00:00 +0800" value="1415" unit="kcal"/>
+  <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" startDate="2025-01-02 08:00:00 +0800" value="9500" unit="count"/>
+  <Record type="HKQuantityTypeIdentifierHeartRate" sourceName="Apple Watch" startDate="2025-01-02 12:00:00 +0800" value="75" unit="count/min"/>
+  <Record type="HKQuantityTypeIdentifierAppleExerciseTime" sourceName="Apple Watch" startDate="2025-01-02 07:00:00 +0800" value="45" unit="min"/>
+  <Record type="HKQuantityTypeIdentifierAppleStandHour" sourceName="Apple Watch" startDate="2025-01-02 09:00:00 +0800" value="1" unit="count"/>
+  <Record type="HKQuantityTypeIdentifierDistanceWalkingRunning" sourceName="Apple Watch" startDate="2025-01-02 08:00:00 +0800" value="7.1" unit="km"/>
+
+  <!-- Jan 3: NO RECORDS (gap day) -->
+
+  <!-- Jan 4: Normal day -->
+  <Record type="HKQuantityTypeIdentifierBodyMass" sourceName="InBody" startDate="2025-01-04 07:30:00 +0800" value="72.1" unit="kg"/>
+  <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" startDate="2025-01-04 06:00:00 +0800" value="280" unit="kcal"/>
+  <Record type="HKQuantityTypeIdentifierBasalEnergyBurned" sourceName="Apple Watch" startDate="2025-01-04 00:00:00 +0800" value="1410" unit="kcal"/>
+  <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" startDate="2025-01-04 08:00:00 +0800" value="7200" unit="count"/>
+  <Record type="HKQuantityTypeIdentifierHeartRate" sourceName="Apple Watch" startDate="2025-01-04 12:00:00 +0800" value="71" unit="count/min"/>
+  <Record type="HKQuantityTypeIdentifierAppleExerciseTime" sourceName="Apple Watch" startDate="2025-01-04 07:00:00 +0800" value="20" unit="min"/>
+
+  <!-- Jan 5: Weight only, no Watch data -->
+  <Record type="HKQuantityTypeIdentifierBodyMass" sourceName="InBody" startDate="2025-01-05 07:30:00 +0800" value="71.9" unit="kg"/>
+
+  <!-- Jan 6-7: Normal days -->
+  <Record type="HKQuantityTypeIdentifierBodyMass" sourceName="InBody" startDate="2025-01-06 07:30:00 +0800" value="72.0" unit="kg"/>
+  <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" startDate="2025-01-06 06:00:00 +0800" value="420" unit="kcal"/>
+  <Record type="HKQuantityTypeIdentifierBasalEnergyBurned" sourceName="Apple Watch" startDate="2025-01-06 00:00:00 +0800" value="1425" unit="kcal"/>
+  <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" startDate="2025-01-06 08:00:00 +0800" value="11200" unit="count"/>
+  <Record type="HKQuantityTypeIdentifierHeartRate" sourceName="Apple Watch" startDate="2025-01-06 12:00:00 +0800" value="85" unit="count/min"/>
+  <Record type="HKQuantityTypeIdentifierAppleExerciseTime" sourceName="Apple Watch" startDate="2025-01-06 07:00:00 +0800" value="55" unit="min"/>
+
+  <Record type="HKQuantityTypeIdentifierBodyMass" sourceName="InBody" startDate="2025-01-07 07:30:00 +0800" value="71.8" unit="kg"/>
+  <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" startDate="2025-01-07 06:00:00 +0800" value="200" unit="kcal"/>
+  <Record type="HKQuantityTypeIdentifierBasalEnergyBurned" sourceName="Apple Watch" startDate="2025-01-07 00:00:00 +0800" value="1418" unit="kcal"/>
+  <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" startDate="2025-01-07 08:00:00 +0800" value="5500" unit="count"/>
+  <Record type="HKQuantityTypeIdentifierHeartRate" sourceName="Apple Watch" startDate="2025-01-07 12:00:00 +0800" value="69" unit="count/min"/>
+
+  <!-- Jan 8: NO RECORDS (gap day) -->
+
+  <!-- Jan 9-15: Normal days with varying data -->
+  <Record type="HKQuantityTypeIdentifierBodyMass" sourceName="InBody" startDate="2025-01-09 07:30:00 +0800" value="71.7" unit="kg"/>
+  <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" startDate="2025-01-09 06:00:00 +0800" value="310" unit="kcal"/>
+  <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" startDate="2025-01-09 08:00:00 +0800" value="8500" unit="count"/>
+  <Record type="HKQuantityTypeIdentifierHeartRate" sourceName="Apple Watch" startDate="2025-01-09 12:00:00 +0800" value="73" unit="count/min"/>
+
+  <!-- Jan 10: Two weight readings (last-of-day test) -->
+  <Record type="HKQuantityTypeIdentifierBodyMass" sourceName="InBody" startDate="2025-01-10 08:00:00 +0800" value="72.3" unit="kg"/>
+  <Record type="HKQuantityTypeIdentifierBodyMass" sourceName="InBody" startDate="2025-01-10 20:00:00 +0800" value="72.1" unit="kg"/>
+  <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" startDate="2025-01-10 06:00:00 +0800" value="250" unit="kcal"/>
+  <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" startDate="2025-01-10 08:00:00 +0800" value="6800" unit="count"/>
+
+  <Record type="HKQuantityTypeIdentifierBodyMass" sourceName="InBody" startDate="2025-01-11 07:30:00 +0800" value="71.6" unit="kg"/>
+  <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" startDate="2025-01-11 06:00:00 +0800" value="380" unit="kcal"/>
+  <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" startDate="2025-01-11 08:00:00 +0800" value="9800" unit="count"/>
+
+  <Record type="HKQuantityTypeIdentifierBodyMass" sourceName="InBody" startDate="2025-01-12 07:30:00 +0800" value="71.5" unit="kg"/>
+  <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" startDate="2025-01-12 06:00:00 +0800" value="150" unit="kcal"/>
+  <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" startDate="2025-01-12 08:00:00 +0800" value="3200" unit="count"/>
+
+  <Record type="HKQuantityTypeIdentifierBodyMass" sourceName="InBody" startDate="2025-01-13 07:30:00 +0800" value="71.8" unit="kg"/>
+  <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" startDate="2025-01-13 06:00:00 +0800" value="440" unit="kcal"/>
+  <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" startDate="2025-01-13 08:00:00 +0800" value="12000" unit="count"/>
+
+  <Record type="HKQuantityTypeIdentifierBodyMass" sourceName="InBody" startDate="2025-01-14 07:30:00 +0800" value="71.4" unit="kg"/>
+  <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" startDate="2025-01-14 06:00:00 +0800" value="290" unit="kcal"/>
+  <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" startDate="2025-01-14 08:00:00 +0800" value="7600" unit="count"/>
+
+  <Record type="HKQuantityTypeIdentifierBodyMass" sourceName="InBody" startDate="2025-01-15 07:30:00 +0800" value="71.3" unit="kg"/>
+  <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" startDate="2025-01-15 06:00:00 +0800" value="320" unit="kcal"/>
+  <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" startDate="2025-01-15 08:00:00 +0800" value="8900" unit="count"/>
+
+  <!-- Extra types that should be ignored/stripped -->
+  <Record type="HKQuantityTypeIdentifierBloodPressureSystolic" sourceName="BP Monitor" startDate="2025-01-01 08:00:00 +0800" value="120" unit="mmHg"/>
+  <Record type="HKQuantityTypeIdentifierBloodPressureSystolic" sourceName="BP Monitor" startDate="2025-01-02 08:00:00 +0800" value="118" unit="mmHg"/>
+  <Record type="HKQuantityTypeIdentifierBloodPressureSystolic" sourceName="BP Monitor" startDate="2025-01-03 08:00:00 +0800" value="122" unit="mmHg"/>
+  <Record type="HKQuantityTypeIdentifierBloodPressureSystolic" sourceName="BP Monitor" startDate="2025-01-04 08:00:00 +0800" value="119" unit="mmHg"/>
+  <Record type="HKQuantityTypeIdentifierBloodPressureSystolic" sourceName="BP Monitor" startDate="2025-01-05 08:00:00 +0800" value="121" unit="mmHg"/>
+  <Record type="HKQuantityTypeIdentifierOxygenSaturation" sourceName="Apple Watch" startDate="2025-01-01 22:00:00 +0800" value="0.98" unit="%"/>
+  <Record type="HKQuantityTypeIdentifierOxygenSaturation" sourceName="Apple Watch" startDate="2025-01-02 22:00:00 +0800" value="0.97" unit="%"/>
+  <Record type="HKQuantityTypeIdentifierOxygenSaturation" sourceName="Apple Watch" startDate="2025-01-03 22:00:00 +0800" value="0.98" unit="%"/>
+  <Record type="HKQuantityTypeIdentifierOxygenSaturation" sourceName="Apple Watch" startDate="2025-01-04 22:00:00 +0800" value="0.99" unit="%"/>
+  <Record type="HKQuantityTypeIdentifierOxygenSaturation" sourceName="Apple Watch" startDate="2025-01-05 22:00:00 +0800" value="0.97" unit="%"/>
+
+  <!-- Clinical record that should be stripped -->
+  <ClinicalRecord type="ClinicalLabResult" identifier="abc123"/>
+  <ClinicalRecord type="ClinicalLabResult" identifier="def456"/>
+  <ClinicalRecord type="ClinicalLabResult" identifier="ghi789"/>
+
+  <!-- Workout that should be stripped -->
+  <Workout workoutActivityType="HKWorkoutActivityTypeRunning" duration="30" startDate="2025-01-02 07:00:00 +0800"/>
+
+</HealthData>
